@@ -1,0 +1,1996 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="narrative">
+  <meta name="design-style" content="charter">
+  <title>公行 × 法律雙引擎並重｜銘傳大學公共事務與行政管理學系 117 學年度擬更名「公共政策與法律學系」完整說明</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js"></script>
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces (Charter) */
+      --background: #f7f4ec;
+      --surface-container-low: #fffdf8;
+      --surface-container: #ece5d4;
+      --surface-container-high: #e3dac4;
+
+      /* Ink */
+      --on-surface: #1c1f26;
+      --on-surface-variant: #4f5360;
+
+      /* Rules */
+      --outline: #b08d57;
+      --outline-variant: #d9cfb8;
+
+      /* Accents */
+      --primary: #14213d;
+      --on-primary: #f7f4ec;
+      --primary-container: #e3e6ee;
+      --on-primary-container: #14213d;
+      --secondary: #2d5a4a;
+      --tertiary: #8a6a35;
+      --error: #9b2c2c;
+      --on-error: #f7f4ec;
+
+      /* Data series */
+      --data-1: #14213d;
+      --data-2: #8a6a35;
+      --data-3: #2d5a4a;
+      --data-4: #5b7aa0;
+      --data-context: #c2bba9;
+
+      /* Fonts (Non-Latin first per foundation rules) */
+      --font-headline: 'Noto Serif TC', 'Libre Caslon Text', serif;
+      --font-body: 'Noto Sans TC', 'Inter', sans-serif;
+      --font-label: 'Noto Sans TC', 'Inter', sans-serif;
+
+      /* Shape */
+      --rounded: 0.125rem;
+      --rounded-lg: 0.125rem;
+      --rounded-full: 0.125rem;
+
+      /* Style effects */
+      --brass-rule: 2px solid var(--outline);
+      --brass-rule-heavy: 3px solid var(--outline);
+      --hairline: 1px solid var(--outline-variant);
+      --navy-rule: 1px solid var(--primary);
+      --leaf-underline: 0 1px 0 var(--outline-variant);
+
+      /* Shared semantic & focus tokens */
+      --positive: #2d5a4a;
+      --warning: #8a6a35;
+      --focus: #14213d;
+
+      /* Type scale (Narrative) */
+      --display-size: clamp(2rem, 1.35rem + 2.4vw, 3.15rem);
+      --headline-size: clamp(1.5rem, 1.18rem + 1.3vw, 2.15rem);
+      --subhead-size: clamp(1.125rem, 1.02rem + 0.45vw, 1.375rem);
+      --body-size: clamp(1rem, 0.96rem + 0.18vw, 1.09375rem);
+      --label-size: clamp(0.75rem, 0.72rem + 0.12vw, 0.8125rem);
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 6rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.65;
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      font-size: inherit;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .title-band :focus-visible {
+      outline: 2px solid var(--on-primary);
+      outline-offset: 2px;
+    }
+
+    /* Layout containers */
+    .container {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 var(--space-lg);
+    }
+
+    .page-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-2xl);
+      padding: var(--space-xl) var(--space-lg) var(--space-3xl);
+      max-width: 1160px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Charter Treatment 1 & 2: Full-bleed Navy Title Band */
+    .title-band {
+      background: var(--primary);
+      color: var(--on-primary);
+      padding: var(--space-2xl) 0 var(--space-xl);
+      border-bottom: var(--brass-rule-heavy);
+    }
+
+    .title-kicker {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: color-mix(in srgb, var(--outline) 78%, var(--on-primary));
+      margin: 0 0 var(--space-sm);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+
+    .kicker-badge {
+      display: inline-block;
+      border: 1px solid color-mix(in srgb, var(--outline) 70%, var(--on-primary));
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--rounded);
+      color: var(--on-primary);
+      font-size: var(--label-size);
+    }
+
+    .title-band h1 {
+      font-family: var(--font-headline);
+      font-weight: 400;
+      font-size: var(--display-size);
+      line-height: 1.18;
+      color: var(--on-primary);
+      margin: 0 0 var(--space-md);
+      max-width: 26ch;
+      padding-bottom: var(--space-md);
+      border-bottom: 1px solid color-mix(in srgb, var(--outline) 65%, var(--primary));
+    }
+
+    .title-band .lede {
+      font-size: clamp(1.0625rem, 1rem + 0.35vw, 1.25rem);
+      line-height: 1.65;
+      color: color-mix(in srgb, var(--on-primary) 84%, var(--primary));
+      max-width: 66ch;
+      margin: 0 0 var(--space-lg);
+    }
+
+    .title-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: center;
+    }
+
+    .nav-jump {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border: 1px solid color-mix(in srgb, var(--outline) 60%, var(--primary));
+      background: transparent;
+      color: var(--on-primary);
+      text-decoration: none;
+      font-size: var(--label-size);
+      font-weight: 500;
+      border-radius: var(--rounded);
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .nav-jump:hover {
+      background: color-mix(in srgb, var(--on-primary) 12%, var(--primary));
+      border-color: var(--outline);
+    }
+
+    /* Key Figures Strip directly under Hero */
+    .figures-band {
+      margin-top: var(--space-xl);
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: var(--space-md);
+    }
+
+    /* Charter Treatment 3 & 4: Brass top rule figure cards & statement figures */
+    .figure-card {
+      background: var(--surface-container-low);
+      border-top: var(--brass-rule);
+      box-shadow: var(--leaf-underline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+
+    .figure-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--on-surface-variant);
+    }
+
+    .figure-value {
+      font-family: var(--font-headline);
+      font-weight: 400;
+      font-size: clamp(1.5rem, 1.25rem + 1vw, 2.05rem);
+      line-height: 1.2;
+      font-variant-numeric: tabular-nums lining-nums;
+      color: var(--on-surface);
+    }
+
+    .figure-delta {
+      font-size: var(--label-size);
+      color: var(--tertiary);
+      font-weight: 600;
+      margin-top: var(--space-xs);
+    }
+    .figure-delta.positive {
+      color: var(--secondary);
+    }
+
+    /* Audience Perspective Switcher Bar */
+    .audience-bar {
+      background: var(--surface-container-low);
+      border-top: var(--brass-rule);
+      border-bottom: var(--hairline);
+      padding: var(--space-lg);
+      border-radius: var(--rounded-lg);
+    }
+
+    .audience-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: var(--space-md);
+      margin-bottom: var(--space-md);
+    }
+
+    .audience-title {
+      font-family: var(--font-headline);
+      font-size: var(--subhead-size);
+      font-weight: 700;
+      margin: 0;
+      color: var(--primary);
+    }
+
+    .audience-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+
+    .btn-tab {
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      border: var(--navy-rule);
+      background: transparent;
+      color: var(--primary);
+      font-weight: 600;
+      font-size: var(--label-size);
+      border-radius: var(--rounded);
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+    }
+    .btn-tab:hover {
+      background: var(--primary-container);
+    }
+    .btn-tab.active {
+      background: var(--primary);
+      color: var(--on-primary);
+    }
+
+    .audience-brief {
+      display: grid;
+      grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+      gap: var(--space-lg);
+      padding-top: var(--space-md);
+      border-top: var(--hairline);
+    }
+
+    .audience-points {
+      margin: 0;
+      padding-left: var(--space-lg);
+    }
+    .audience-points li {
+      margin-bottom: var(--space-sm);
+    }
+
+    .audience-callout {
+      background: var(--surface-container);
+      padding: var(--space-md);
+      border-left: 3px solid var(--outline);
+      border-radius: var(--rounded);
+    }
+
+    /* Charter Treatment 5: Section Head with Brass Top & Hairline Bottom */
+    .section-block {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-lg);
+    }
+
+    .section-head {
+      border-top: var(--brass-rule);
+      padding-top: var(--space-md);
+      border-bottom: var(--hairline);
+      padding-bottom: var(--space-md);
+    }
+
+    .section-index {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--tertiary);
+      display: block;
+      margin-bottom: var(--space-xs);
+    }
+
+    .section-head h2 {
+      font-family: var(--font-headline);
+      font-weight: 400;
+      font-size: var(--headline-size);
+      line-height: 1.25;
+      color: var(--on-surface);
+      margin: 0 0 var(--space-sm);
+    }
+
+    .section-standfirst {
+      color: var(--on-surface-variant);
+      max-width: 68ch;
+      margin: 0;
+    }
+
+    /* Editorial Asymmetric Two-Column Layouts */
+    .split-asymmetric {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+      gap: var(--space-xl);
+      align-items: start;
+    }
+
+    .split-balanced {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-lg);
+    }
+
+    .prose {
+      max-width: 65ch;
+    }
+    .prose p {
+      margin: 0 0 var(--space-md);
+    }
+    .prose h3 {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: var(--subhead-size);
+      margin: var(--space-lg) 0 var(--space-sm);
+      color: var(--primary);
+    }
+
+    /* Stamps / Tags (Squared, 1px brass outline) */
+    .stamp-tag {
+      display: inline-block;
+      border: 1px solid var(--outline);
+      color: var(--tertiary);
+      background: transparent;
+      font-size: var(--label-size);
+      font-weight: 600;
+      padding: 0.125rem 0.5rem;
+      border-radius: var(--rounded);
+      line-height: 1.5;
+    }
+    .stamp-tag.navy {
+      border-color: var(--primary);
+      color: var(--primary);
+      background: var(--primary-container);
+    }
+    .stamp-tag.green {
+      border-color: var(--secondary);
+      color: var(--secondary);
+    }
+
+    /* Tables (Charter style: no vertical lines, header band, hairlines) */
+    .table-wrap {
+      background: var(--surface-container-low);
+      border-top: var(--brass-rule);
+      box-shadow: var(--leaf-underline);
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9375rem;
+      text-align: left;
+    }
+
+    thead th {
+      background: var(--surface-container-high);
+      color: var(--on-surface);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      padding: var(--space-sm) var(--space-md);
+      border-bottom: var(--brass-rule);
+      white-space: nowrap;
+    }
+
+    tbody td {
+      padding: var(--space-sm) var(--space-md);
+      border-bottom: var(--hairline);
+      vertical-align: top;
+    }
+
+    tbody tr:hover {
+      background: var(--surface-container);
+    }
+
+    .num-col {
+      text-align: right;
+      font-variant-numeric: tabular-nums lining-nums;
+      white-space: nowrap;
+    }
+
+    /* Interactive Chart Panel */
+    .chart-panel {
+      background: var(--surface-container-low);
+      border-top: var(--brass-rule);
+      box-shadow: var(--leaf-underline);
+      padding: var(--space-lg);
+    }
+    .chart-title {
+      font-family: var(--font-headline);
+      font-size: var(--subhead-size);
+      font-weight: 700;
+      margin: 0 0 var(--space-xs);
+      color: var(--on-surface);
+    }
+    .chart-sub {
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      margin: 0 0 var(--space-md);
+    }
+    .chart-box {
+      position: relative;
+      min-height: 280px;
+      width: 100%;
+    }
+
+    /* Dual Engine Schematic */
+    .engine-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+      gap: var(--space-md);
+      align-items: stretch;
+    }
+
+    .engine-panel {
+      background: var(--surface-container-low);
+      border-top: var(--brass-rule);
+      box-shadow: var(--leaf-underline);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .engine-panel.primary-accent {
+      border-top-color: var(--primary);
+    }
+    .engine-panel h3 {
+      font-family: var(--font-headline);
+      font-size: var(--subhead-size);
+      font-weight: 700;
+      margin: 0;
+      color: var(--primary);
+    }
+
+    .engine-bridge {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: var(--space-md);
+      background: var(--surface-container);
+      border: var(--hairline);
+      text-align: center;
+      min-width: 130px;
+    }
+
+    /* Card grids */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(270px, 100%), 1fr));
+      gap: var(--space-lg);
+    }
+
+    .leaf-card {
+      background: var(--surface-container-low);
+      border-top: var(--brass-rule);
+      box-shadow: var(--leaf-underline);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .leaf-card h3 {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: var(--subhead-size);
+      margin: 0;
+      color: var(--primary);
+    }
+
+    /* Filter & Control Bars */
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-md);
+      align-items: end;
+      background: var(--surface-container);
+      padding: var(--space-md) var(--space-lg);
+      border-top: var(--hairline);
+      border-bottom: var(--hairline);
+    }
+
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+      min-width: 160px;
+      flex: 1 1 200px;
+    }
+
+    .field-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--on-surface-variant);
+    }
+
+    .field-input, .field-select {
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      background: var(--surface-container-low);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      color: var(--on-surface);
+    }
+    .field-select {
+      padding-right: var(--space-xl);
+    }
+    .field-input:focus, .field-select:focus {
+      border-color: var(--primary);
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+
+    .btn-secondary {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      background: transparent;
+      border: var(--navy-rule);
+      color: var(--primary);
+      font-size: var(--label-size);
+      font-weight: 600;
+      border-radius: var(--rounded);
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .btn-secondary:hover {
+      background: var(--primary-container);
+    }
+    .btn-secondary.active {
+      background: var(--primary);
+      color: var(--on-primary);
+    }
+
+    .btn-primary {
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-lg);
+      background: var(--primary);
+      border: var(--navy-rule);
+      color: var(--on-primary);
+      font-size: var(--label-size);
+      font-weight: 600;
+      border-radius: var(--rounded);
+      cursor: pointer;
+      transition: opacity var(--dur-micro) var(--ease-out);
+    }
+    .btn-primary:hover {
+      opacity: 0.92;
+    }
+
+    /* Career Selector Interactive Panel */
+    .career-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: var(--space-sm);
+    }
+
+    .career-btn {
+      text-align: left;
+      padding: var(--space-md);
+      background: var(--surface-container-low);
+      border: var(--hairline);
+      border-top: var(--brass-rule);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+      min-height: 44px;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .career-btn:hover {
+      background: var(--surface-container);
+    }
+    .career-btn.active {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-top-color: var(--outline);
+    }
+    .career-btn.active .career-sub {
+      color: color-mix(in srgb, var(--on-primary) 78%, var(--primary));
+    }
+    .career-title {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: 1rem;
+    }
+    .career-sub {
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+    }
+
+    .career-detail {
+      background: var(--surface-container-low);
+      border-top: var(--brass-rule);
+      box-shadow: var(--leaf-underline);
+      padding: var(--space-lg);
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+      gap: var(--space-xl);
+    }
+
+    /* Bar Exam 20-Credit Planner */
+    .planner-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+      gap: var(--space-xl);
+      align-items: start;
+    }
+
+    .credit-checklist {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-sm);
+    }
+
+    .check-card {
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-sm);
+      padding: var(--space-sm) var(--space-md);
+      background: var(--surface-container-low);
+      border: var(--hairline);
+      cursor: pointer;
+      min-height: 44px;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .check-card:hover {
+      background: var(--surface-container);
+    }
+    .check-card.checked {
+      background: var(--primary-container);
+      border-color: var(--primary);
+    }
+    .check-card input[type="checkbox"] {
+      margin-top: 0.25rem;
+      accent-color: var(--primary);
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+
+    .meter-track {
+      height: 12px;
+      background: var(--surface-container);
+      border: var(--hairline);
+      margin: var(--space-sm) 0;
+      overflow: hidden;
+    }
+    .meter-fill {
+      height: 100%;
+      background: var(--primary);
+      transition: width var(--dur-short) var(--ease-out);
+    }
+    .meter-fill.ready {
+      background: var(--secondary);
+    }
+
+    /* FAQ Accordion */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      border-top: var(--brass-rule);
+    }
+
+    .faq-item {
+      background: var(--surface-container-low);
+      border-bottom: var(--hairline);
+    }
+
+    .faq-trigger {
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: 0;
+      padding: var(--space-md) var(--space-lg);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+      cursor: pointer;
+      min-height: 52px;
+      color: var(--on-surface);
+      font-weight: 600;
+    }
+    .faq-trigger:hover {
+      background: var(--surface-container);
+    }
+
+    .faq-q-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+
+    .faq-icon {
+      font-family: var(--font-headline);
+      font-size: 1.25rem;
+      color: var(--tertiary);
+      flex-shrink: 0;
+    }
+
+    .faq-body {
+      padding: 0 var(--space-lg) var(--space-lg);
+      color: var(--on-surface-variant);
+      max-width: 72ch;
+      display: none;
+    }
+    .faq-item.open .faq-body {
+      display: block;
+    }
+
+    /* Notice / Callout Banner */
+    .statement-box {
+      background: var(--surface-container);
+      border-left: 4px solid var(--primary);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+
+    .status-msg {
+      font-size: var(--label-size);
+      color: var(--secondary);
+      font-weight: 600;
+      min-height: 1.4em;
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: var(--brass-rule);
+      padding: var(--space-xl) 0 var(--space-2xl);
+      margin-top: var(--space-xl);
+      color: var(--on-surface-variant);
+      font-size: var(--label-size);
+    }
+
+    /* Scroll reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity var(--dur-short) var(--ease-out), transform var(--dur-short) var(--ease-out);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 900px) {
+      .figures-band { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .split-asymmetric,
+      .split-balanced,
+      .audience-brief,
+      .career-detail,
+      .planner-layout { grid-template-columns: 1fr; }
+      .career-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .engine-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 640px) {
+      .figures-band,
+      .career-grid,
+      .credit-checklist { grid-template-columns: 1fr; }
+      .title-band { padding: var(--space-xl) 0 var(--space-lg); }
+      .page-grid { padding: var(--space-lg) var(--space-md) var(--space-2xl); gap: var(--space-xl); }
+      .container { padding: 0 var(--space-md); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. Navy Title Band -->
+  <header class="title-band">
+    <div class="container">
+      <div class="title-kicker">
+        <span class="kicker-badge">117 學年度更名規劃專頁</span>
+        <span>銘傳大學公共事務與行政管理學系（大學部｜碩士班｜碩士在職專班）</span>
+      </div>
+      <h1>公行與法律雙引擎並重：擬更名「公共政策與法律學系」完整說明</h1>
+      <p class="lede">
+        面對 AI 治理、企業法遵與永續轉型的跨界需求，本系規劃於 117 學年度更名為「公共政策與法律學系」。
+        這不是放棄原本的公共行政專業，而是保留本系最強的公共治理、AI 數據分析與民意調查實作根基，
+        再裝上法學思維與制度設計的第二具引擎，讓大學部、研究生與準新生擁有更寬廣而不焦慮的職涯選擇。
+      </p>
+      <div class="title-actions">
+        <a class="nav-jump" href="#sec-trend">01 高教趨勢與他校對照</a>
+        <a class="nav-jump" href="#sec-engines">02 雙引擎與公行四大優勢</a>
+        <a class="nav-jump" href="#sec-audience">03 專屬重點與職涯地圖</a>
+        <a class="nav-jump" href="#sec-curriculum">04 114 課表與 117 雙軌規劃</a>
+        <a class="nav-jump" href="#sec-bar">05 律師規則與 20 學分試算</a>
+        <a class="nav-jump" href="#sec-faq">06 學生疑慮安心 Q&amp;A</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-grid">
+
+    <!-- Key Statement Figures -->
+    <section aria-label="核心規劃數據摘要">
+      <div class="figures-band">
+        <div class="figure-card">
+          <span class="figure-label">擬定更名施行學年度</span>
+          <span class="figure-value">117 學年度</span>
+          <span class="figure-delta">公共事務與行政管理 → 公共政策與法律</span>
+        </div>
+        <div class="figure-card">
+          <span class="figure-label">大學部外系選修承認上限</span>
+          <span class="figure-value">20 學分</span>
+          <span class="figure-delta positive">現行 128 學分內即享法律跨修空間</span>
+        </div>
+        <div class="figure-card">
+          <span class="figure-label">碩士班 / 碩專班學分規模</span>
+          <span class="figure-value">35 / 30 學分</span>
+          <span class="figure-delta">外所承認最高 6 學分，含數位治理研究</span>
+        </div>
+        <div class="figure-card">
+          <span class="figure-label">司律相當科系法學門檻</span>
+          <span class="figure-value">7 科 20 學分</span>
+          <span class="figure-delta">每科至多採計 3 學分，分流選修不強迫</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Audience Perspective Switcher -->
+    <section class="audience-bar" aria-label="依身分切換關注重點">
+      <div class="audience-header">
+        <div>
+          <span class="section-index">QUICK ORIENTATION｜快速對焦你最關心的問題</span>
+          <h2 class="audience-title">先選擇你的身分，立即看更名對你代表什麼</h2>
+        </div>
+        <div class="audience-tabs" role="group" aria-label="身分視角切換">
+          <button type="button" class="btn-tab active" data-role="undergrad" onclick="selectAudience('undergrad')">大學部在學生</button>
+          <button type="button" class="btn-tab" data-role="grad" onclick="selectAudience('grad')">碩士班與碩專班</button>
+          <button type="button" class="btn-tab" data-role="prospective" onclick="selectAudience('prospective')">準新生與家長</button>
+        </div>
+      </div>
+      <div class="audience-brief" id="audience-panel">
+        <!-- Populated dynamically by JS -->
+      </div>
+    </section>
+
+    <!-- Section 01: Higher Ed Trend & Peer Benchmarks -->
+    <section class="section-block reveal" id="sec-trend">
+      <div class="section-head">
+        <span class="section-index">SECTION 01｜高教脈動與同儕標竿比較</span>
+        <h2>為何全國公行與公共事務學系紛紛納入「法律」？</h2>
+        <p class="section-standfirst">
+          台灣高教界近年出現明確的「法政跨域整合」趨勢。面對 AI 監管、碳費政策、行政救濟與企業合規需求，
+          單純強調行政管理已難以回應實務；在系名與課程中加入「法律」，正是為了突破單一國考想像、把職涯出口同時打開到公部門法制與私部門法遵。
+        </p>
+      </div>
+
+      <div class="split-asymmetric">
+        <div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>學校與系名演變</th>
+                  <th>實施時間</th>
+                  <th>核心課程光譜與定位</th>
+                  <th>畢業優勢</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>淡江大學</strong><br>公共行政學系 → <br><strong>公共行政暨法律學系</strong></td>
+                  <td class="num-col">115 學年度<br>起更名</td>
+                  <td>
+                    系訂必修 59 學分直接納入憲法(4)、民法總則(4)、刑法總分則(6)、民法債總(4)、行政法(4)等 22 學分法學核心，系選修再開訴訟法、商事法與 AI 法律。
+                  </td>
+                  <td>強化法制公職與法研所接軌，惟傳統公行與數據課占比相對縮減。</td>
+                </tr>
+                <tr>
+                  <td><strong>國立中央大學</strong><br><strong>法律與政府學系</strong>（新設）</td>
+                  <td class="num-col">115 學年度<br>正式成立</td>
+                  <td>
+                    由原本法政研究所向下扎根為大學部，以「法律」與「公共政策／政府治理」為雙主軸。
+                  </td>
+                  <td>定位清楚瞄準科技政策、政府法制與高階政策幕僚人才。</td>
+                </tr>
+                <tr>
+                  <td><strong>銘傳大學（本系規劃）</strong><br>公共事務與行政管理學系 → <br><strong>公共政策與法律學系</strong></td>
+                  <td class="num-col">117 學年度<br>擬更名</td>
+                  <td>
+                    <strong>公行 × 法律雙引擎並重：</strong>完整保留 AI 與統計軟體、CATI 民調實作、公共管理與 ESG 課程，並以「雙軌選修模組＋20 學分外系跨修」分流賦能法學訓練。
+                  </td>
+                  <td>不逼迫全員背法條考司律，同時保住數據治理優勢與法學進修彈性。</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="chart-panel">
+          <h3 class="chart-title">專業必修結構對照：淡江 115 課程 vs. 銘傳 114 課程</h3>
+          <p class="chart-sub">兩校系訂／專業必修同為 59 學分，觀察核心比重配置差異（單位：學分）</p>
+          <div class="chart-box">
+            <canvas id="curriculumCompareChart" aria-label="淡江115與銘傳114專業必修學分分布比較圖"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <div class="statement-box">
+        <strong>如何客觀判斷一所「政策與法律」科系的真正定位？（四項指標自我檢核）</strong>
+        <p style="margin:0;">
+          觀察台灣各校法政系名科系，光譜大致分為「公行主軸＋法律賦能」與「法政雙主軸／偏重法學」兩類：
+          主要看（1）民法與刑法是採「概要」還是「總則、債編、物權、分則」拆細；
+          （2）民事／刑事訴訟法與商事法是否常態開課；
+          （3）大一必修是以政治、行政、經濟與統計為主，還是民刑法為主；
+          （4）專任師資是否涵蓋公法、民商與刑事法博士。
+          <strong>銘傳的強項在於既有公行、民調與 AI 數據能量極為完整，更名策略是「以公行與政策分析為本體，透過法學模組與外系資源精準賦能」，而非盲目變成傳統法律系補習班。</strong>
+        </p>
+      </div>
+    </section>
+
+    <!-- Section 02: Dual Engines & Existing MCU Strengths -->
+    <section class="section-block reveal" id="sec-engines">
+      <div class="section-head">
+        <span class="section-index">SECTION 02｜核心理念：不取代、只賦能</span>
+        <h2>「公行 × 法律」雙引擎並重：為什麼原本的公行能力才是你的最大底氣？</h2>
+        <p class="section-standfirst">
+          許多同學擔心改名後，原本熟悉的公行課程會被法律擠壓，甚至每天只能背法條。事實恰好相反：
+          純法律系學生缺乏「政策評估、統計建模、組織管理與民意調查」訓練；當你原本就擁有這套實作武器，再疊加法規解讀與行政法制能力，才真正具備市場稀缺性。
+        </p>
+      </div>
+
+      <div class="engine-grid">
+        <div class="engine-panel primary-accent">
+          <span class="stamp-tag navy">左引擎｜本系既有核心優勢（完整保留並升級）</span>
+          <h3>公共治理 × AI 數據 × 民調實作</h3>
+          <ul style="margin:0; padding-left:1.25rem;">
+            <li><strong>公共治理與組織管理：</strong>行政學、公共管理、公共人力資源管理、政府財政與預算、專案管理與公共事務實習。</li>
+            <li><strong>AI 與統計軟體分析（全校亮點）：</strong>大一「人工智慧概論」「程式設計」、大三必修「AI 與統計軟體分析」、碩士班「AI 與數位治理」，培養用數據做政策決策的硬實力。</li>
+            <li><strong>民意調查組專業實作：</strong>全國公行系少見的「CATI 電腦輔助電話訪問系統操作與實習」、問卷設計、網路與多媒體民調、市場調查。</li>
+            <li><strong>跨界企業與永續視野：</strong>政府與企業、永續發展與環境政治、GIS 地理資訊系統與政策應用、政府採購實務。</li>
+          </ul>
+        </div>
+
+        <div class="engine-bridge" aria-label="雙引擎匯流加乘效果">
+          <svg width="44" height="44" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+            <circle cx="15" cy="22" r="10" stroke="currentColor" stroke-width="2"/>
+            <circle cx="29" cy="22" r="10" stroke="currentColor" stroke-width="2"/>
+            <path d="M22 10V34" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/>
+          </svg>
+          <strong style="margin-top:0.5rem; color:var(--primary);">賦能加乘</strong>
+          <span style="font-size:var(--label-size); color:var(--on-surface-variant); margin-top:0.25rem;">
+            政策脈絡 ＋ 法規工具<br>= 解決真實公共問題
+          </span>
+        </div>
+
+        <div class="engine-panel">
+          <span class="stamp-tag">右引擎｜法律賦能工具（分層引導、不強制）</span>
+          <h3>法規解讀 × 制度設計 × 合規判斷</h3>
+          <ul style="margin:0; padding-left:1.25rem;">
+            <li><strong>基礎法學素養（入門無痛）：</strong>透過法學緒論、憲法、行政法打底，學會看懂法條架構與行政程序，而不是死背條文號。</li>
+            <li><strong>文官與公法實務：</strong>公文製作與法規設計、民法概要、刑法概要、現行考銓制度、移民暨國籍法、政府採購法規。</li>
+            <li><strong>分流選修與跨修彈性：</strong>想考法制、走企業法遵或挑戰司律的同學，可藉由雙軌選修模組與 <strong>20 學分外系承認額度</strong> 深化民刑商法與訴訟法，不必讓所有同學背負相同考科壓力。</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Interactive Strength Course Explorer -->
+      <div>
+        <div class="controls-row">
+          <div style="flex:1 1 260px;">
+            <span class="field-label" style="display:block; margin-bottom:var(--space-xs);">盤點銘傳公行 114 課程既有亮點（篩選查看）</span>
+            <div class="filter-pills" role="group" aria-label="特色課程類別篩選">
+              <button type="button" class="btn-secondary active" data-strength="all" onclick="filterStrengths('all')">全部特色課群</button>
+              <button type="button" class="btn-secondary" data-strength="ai" onclick="filterStrengths('ai')">AI 與統計數據</button>
+              <button type="button" class="btn-secondary" data-strength="poll" onclick="filterStrengths('poll')">民意調查實作</button>
+              <button type="button" class="btn-secondary" data-strength="gov" onclick="filterStrengths('gov')">公共治理與管理</button>
+              <button type="button" class="btn-secondary" data-strength="esg" onclick="filterStrengths('esg')">企業永續與跨界</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-grid" id="strength-cards" style="margin-top:var(--space-md);">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 03: Audience Priorities & Career Pathways -->
+    <section class="section-block reveal" id="sec-audience">
+      <div class="section-head">
+        <span class="section-index">SECTION 03｜三大對象專屬重點與四大職涯出口</span>
+        <h2>大學部、碩士班與碩專班，各自如何因更名而受益？</h2>
+        <p class="section-standfirst">
+          不同學制的同學需求不同：大學部重視職涯試探與多元門票、碩士班重視研究方法與數位政策前沿、碩專班則強調在職管理與法規實務升級。
+        </p>
+      </div>
+
+      <div class="card-grid">
+        <article class="leaf-card">
+          <span class="stamp-tag navy">大學部（128 學分）</span>
+          <h3>先厚植數據治理，再按性向決定法律深度</h3>
+          <p>
+            大一至大三保有完整政治、行政、統計、AI 與民調實作訓練，並以「公共事務實習（3學分）」接軌職場。
+            喜歡公行管理的同學可走原強項；對法制或企業法遵有興趣者，善用系內雙軌選修與 <strong>20 學分外系選修額度</strong> 就能跨修法律學院核心課程。
+          </p>
+        </article>
+        <article class="leaf-card">
+          <span class="stamp-tag green">碩士班（35 學分）</span>
+          <h3>研究方法 × AI 數位治理，突破傳統政研所框架</h3>
+          <p>
+            必修 15 學分涵蓋質化、量化研究方法與「AI 與數位治理（3學分）」，選修則跨足行政法專題、公法專題、政策評估、能源與氣候變遷及兩岸治理。
+            另有 <strong>6 學分外所選修承認彈性</strong>，並提供修課補救英語能力檢定的友善機制，助同學前進智庫、國會幕僚與高階政策分析。
+          </p>
+        </article>
+        <article class="leaf-card">
+          <span class="stamp-tag">碩士在職專班（30 學分）</span>
+          <h3>職場決策者的「法規風險與數位治理」升級站</h3>
+          <p>
+            總學分 30（含碩士論文 4 學分、必修 10 學分、選修 16 學分），必修納入「行政法研究」與「地方政府與政治」，
+            選修鎖定職場高度剛需：政府採購政策與法規、金融科技風險與數位監理、人工智慧與數位治理、都市更新與產業重建、談判與危機處理，並可承認外所 6 學分。
+          </p>
+        </article>
+      </div>
+
+      <!-- Interactive Career Matrix Explorer -->
+      <div>
+        <h3 style="font-family:var(--font-headline); font-size:var(--subhead-size); margin:var(--space-md) 0 var(--space-sm); color:var(--primary);">
+          點選下方四大職涯路徑，查看「公行 × 法律」如何幫你建立競爭優勢
+        </h3>
+        <div class="career-grid" role="tablist" aria-label="四大職涯發展路徑">
+          <button type="button" class="career-btn active" data-career="civil" onclick="selectCareer('civil')">
+            <span class="career-title">01 公職與國家考試</span>
+            <span class="career-sub">高普考一般行政／法制／廉政</span>
+          </button>
+          <button type="button" class="career-btn" data-career="compliance" onclick="selectCareer('compliance')">
+            <span class="career-title">02 企業法遵與風控</span>
+            <span class="career-sub">金融、科技業 Compliance &amp; Risk</span>
+          </button>
+          <button type="button" class="career-btn" data-career="gr" onclick="selectCareer('gr')">
+            <span class="career-title">03 政府關係 GR 與 ESG</span>
+            <span class="career-sub">公共事務、碳費與 AI 監管應對</span>
+          </button>
+          <button type="button" class="career-btn" data-career="law" onclick="selectCareer('law')">
+            <span class="career-title">04 司律實務與科法所</span>
+            <span class="career-sub">科際整合法研所／律師司法官</span>
+          </button>
+        </div>
+        <div class="career-detail" id="career-detail-panel">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 04: Curriculum Roadmap & 114 Course Explorer -->
+    <section class="section-block reveal" id="sec-curriculum">
+      <div class="section-head">
+        <span class="section-index">SECTION 04｜課程銜接與現有架構透明查閱</span>
+        <h2>114 學年度課程基礎與 117「雙軌選修模組」調整方向</h2>
+        <p class="section-standfirst">
+          在既有 114 學年度「國家文官培育組」、「組織行政管理組」、「民意調查組」的堅實基礎上，
+          117 學年度課程調整方向採「維持共同治理基礎＋雙軌選修分流」，不破壞原本公行與數據特色，同時為需要深耕法律的同學鋪好明確路徑。
+        </p>
+      </div>
+
+      <div class="split-balanced">
+        <div class="leaf-card">
+          <span class="stamp-tag green">選修軌道 A｜公共治理與數據決策軌</span>
+          <h3>適合志在：公部門治理、民調分析、企業永續與專案管理</h3>
+          <ul style="margin:0; padding-left:1.25rem;">
+            <li><strong>數據與調查核心：</strong>AI 與統計軟體分析、CATI 系統操作與實習、問卷設計與報告寫作、政府決策與民意數據探索、GIS 與政策應用。</li>
+            <li><strong>政策與永續實務：</strong>政府與企業、永續發展與政策創新、敏捷專案管理、非營利組織管理、公共事務實習。</li>
+            <li><strong>基礎法政素養：</strong>保留憲法、行政法、法學緒論、政府採購法規等實用公法能力，不增加過重的民刑事訴訟考科負擔。</li>
+          </ul>
+        </div>
+
+        <div class="leaf-card">
+          <span class="stamp-tag navy">選修軌道 B｜法政實務與跨修深造軌</span>
+          <h3>適合志在：高考法制／廉政、企業法遵、科法所與司律 20 學分</h3>
+          <ul style="margin:0; padding-left:1.25rem;">
+            <li><strong>系內法政強化：</strong>公文製作與法規設計、民法概要、刑法概要、行政法延伸、現行考銓制度、移民暨國籍法、人工智慧與政策管理。</li>
+            <li><strong>20 學分外系跨修機制（現行即適用）：</strong>大學部畢業學分中承認高達 <strong>20 學分外系選修</strong>（含法律學院之民總、債編、物權、刑總分、民刑訴訟法與商事法），無須延畢或額外繳交龐大輔修學分費即可精準湊足目標學分。</li>
+            <li><strong>研究所銜接：</strong>碩士班／碩專班同樣具備 <strong>6 學分外所承認彈性</strong>，可跨修公法與監理專題。</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Interactive 114 Curriculum Explorer -->
+      <div>
+        <div class="controls-row">
+          <div class="field-group">
+            <label class="field-label" for="program-select">選擇學制架構（114 學年度現行）</label>
+            <select id="program-select" class="field-select" onchange="onProgramChange()">
+              <option value="ug">大學部（畢業 128 學分｜外系承認 20）</option>
+              <option value="ma">碩士班（畢業 35 學分｜外所承認 6）</option>
+              <option value="empa">碩士在職專班（畢業 30 學分｜含論文 4）</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="category-select">篩選課群分類</label>
+            <select id="category-select" class="field-select" onchange="renderCourseTable()">
+              <option value="all">全部分類</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="course-search">搜尋課程關鍵字（如 AI、民調、法、永續）</label>
+            <input id="course-search" type="text" class="field-input" placeholder="輸入課名或代碼…" oninput="renderCourseTable()">
+          </div>
+        </div>
+
+        <div class="figure-card" id="program-summary-bar" style="margin-top:var(--space-md); margin-bottom:var(--space-md);">
+          <!-- Populated by JS -->
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>課群分類</th>
+                <th>科目代號</th>
+                <th>科目名稱</th>
+                <th>年級／學期</th>
+                <th>選別</th>
+                <th class="num-col">學分</th>
+                <th class="num-col">時數</th>
+              </tr>
+            </thead>
+            <tbody id="course-table-body">
+              <!-- Populated by JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 05: Bar Exam Rule Art. 5 & 20-Credit Planner -->
+    <section class="section-block reveal" id="sec-bar">
+      <div class="section-head">
+        <span class="section-index">SECTION 05｜誠實透明的制度溝通與預期管理</span>
+        <h2>《律師考試規則》第 5 條檢核：更名後就能直接考律師嗎？</h2>
+        <p class="section-standfirst">
+          我們堅持對學生與家長提供最準確、不話術的法規資訊。依據考選部《專門職業及技術人員高等考試律師考試規則》第 5 條，
+          「直接具備應考資格」與「相當科系＋修滿 20 學分」有明確界線；了解規則，才能精準規劃而不走冤枉路。
+        </p>
+      </div>
+
+      <div class="planner-layout">
+        <div>
+          <div class="statement-box" style="margin-bottom:var(--space-lg);">
+            <strong>關鍵法規實話：為何「公共政策與法律學系」屬於第 5 條第 2 款？</strong>
+            <p style="margin:0;">
+              律師考試規則第 5 條第 1 款明列可直接報考的系名為「法律、法學、司法、財經法律、財金法律、政治法律、海洋法律、科技法律」等科系。
+              因此，無論是淡江的「公共行政暨法律學系」或本系擬更名的「公共政策與法律學系」，皆不在直接列舉名單內，
+              若同學未來有志報考律師，須循 <strong>第 5 條第 2 款（相當科系畢業＋修習指定法律科目）</strong>：
+              須修畢 <strong>民法、刑法、商事法、訴訟法等指定核心領域至少 7 科、合計 20 學分以上（且每科至多採計 3 學分）</strong>。
+            </p>
+          </div>
+
+          <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:var(--space-sm); margin-bottom:var(--space-sm);">
+            <span class="field-label">勾選你想修習的核心法律科目（試算 7 科 / 20 學分門檻）</span>
+            <div class="filter-pills">
+              <button type="button" class="btn-secondary" onclick="applyBarPreset('admin')">預設：公職行政軌</button>
+              <button type="button" class="btn-secondary" onclick="applyBarPreset('corp')">預設：企業法遵軌</button>
+              <button type="button" class="btn-secondary" onclick="applyBarPreset('bar')">預設：司律 20 學分達標</button>
+            </div>
+          </div>
+
+          <div class="credit-checklist" id="bar-checklist">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <aside class="figure-card" aria-live="polite">
+          <span class="figure-label">司律第 5 條第 2 款｜模擬盤點結果</span>
+          <div style="display:flex; justify-content:space-between; align-items:baseline; margin-top:var(--space-xs);">
+            <span class="figure-value" id="bar-credits-display">0 / 20 學分</span>
+            <span class="stamp-tag navy" id="bar-subjects-display">已選 0 / 7 科</span>
+          </div>
+          <div class="meter-track" role="progressbar" aria-valuemin="0" aria-valuemax="20" aria-valuenow="0" id="bar-progress-wrap">
+            <div class="meter-fill" id="bar-progress-fill" style="width:0%;"></div>
+          </div>
+          <p id="bar-status-text" style="margin:var(--space-sm) 0; font-weight:600; color:var(--primary);"></p>
+          <div style="border-top:var(--hairline); padding-top:var(--space-sm); font-size:0.9375rem; color:var(--on-surface-variant);">
+            <p style="margin:0 0 var(--space-xs);"><strong>路徑搭配建議：</strong></p>
+            <p id="bar-advice-text" style="margin:0;"></p>
+          </div>
+          <p style="margin:var(--space-md) 0 0; font-size:var(--label-size); color:var(--on-surface-variant);">
+            註：本試算依《律師考試規則》第 5 條每科採計上限 3 學分之原則模擬，實際認列科目與學分仍以考選部正式審查及各學年度開課表為準。
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Section 06: Student Reassurance & Law Onboarding Q&A -->
+    <section class="section-block reveal" id="sec-faq">
+      <div class="section-head">
+        <span class="section-index">SECTION 06｜學生疑慮與法律入門安心 Q&amp;A</span>
+        <h2>關於改名、課表保障與「怕法律太難」的 8 個關鍵回答</h2>
+        <p class="section-standfirst">
+          把同學最常私下討論的擔憂攤開來一次講清楚。如果不確定這份改革對自己的影響，請直接展開對應問題查看。
+        </p>
+      </div>
+
+      <div class="controls-row">
+        <div style="flex:1 1 100%;">
+          <span class="field-label" style="display:block; margin-bottom:var(--space-xs);">依疑問主題篩選</span>
+          <div class="filter-pills" role="group" aria-label="Q&A 主題篩選">
+            <button type="button" class="btn-secondary active" data-faq="all" onclick="filterFaq('all')">全部 8 題</button>
+            <button type="button" class="btn-secondary" data-faq="rights" onclick="filterFaq('rights')">課表與在學生權益</button>
+            <button type="button" class="btn-secondary" data-faq="fear" onclick="filterFaq('fear')">法律畏懼與分層學習</button>
+            <button type="button" class="btn-secondary" data-faq="career" onclick="filterFaq('career')">司律迷思與跨域出路</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-list" id="faq-container">
+        <!-- Populated by JS -->
+      </div>
+
+      <!-- Shareable Summary Helper -->
+      <div class="statement-box" style="margin-top:var(--space-md);">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:var(--space-md);">
+          <div>
+            <strong>需要分享給班上同學、研究室夥伴或家長嗎？</strong>
+            <p style="margin:var(--space-xs) 0 0; color:var(--on-surface-variant); font-size:0.9375rem;">
+              點選右側按鈕即可複製「117 擬更名公共政策與法律學系」重點懶人包文字，方便貼入群組或信件。
+            </p>
+          </div>
+          <button type="button" class="btn-primary" onclick="copyShareSummary()">複製重點摘要文字</button>
+        </div>
+        <div class="status-msg" id="copy-status" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p style="margin:0 0 var(--space-xs);">
+        <strong>資料依據與說明：</strong>本頁面資訊整理自銘傳大學公共事務與行政管理學系 114 學年度大學部／碩士班／碩士在職專班課程架構、〈「公共政策與法律學系」更名芻議〉研析報告，以及淡江大學公共行政暨法律學系 115 學年度入學新生課程規劃表與第二主修／輔修科目表。
+      </p>
+      <p style="margin:0;">
+        117 學年度更名與實際課程配當尚待校內各級會議與教育部核定程序，最終必選修科目仍以入學或當學年度公告之正式課程架構表為準。
+      </p>
+    </footer>
+
+  </main>
+
+  <script>
+    // --- 1. Audience Data (Template literals for safe string handling) ---
+    const audienceData = {
+      undergrad: {
+        title: `給大學部在學生（114 學年度及以前入學）：不強迫改道，只多一條法律捷徑`,
+        points: [
+          `<strong>課表權益原則：</strong>大學部畢業總學分維持 128 學分（校定 16＋通識 12＋專必 59＋專選 41），既有修業規定不溯及增加負擔；依據現行規範，新開選修課程多可追溯適用，讓你自由選修加值。`,
+          `<strong>不擅長背法條也不怕：</strong>原本的「AI 與統計軟體分析」、「CATI 民意調查實習」、「政府與企業」、「永續發展」通通都在，法律是用來補強政策分析與求職履歷的賦能工具。`,
+          `<strong>想考法制／企業法遵／司律都有路：</strong>現行架構已承認高達 <strong>20 學分外系選修</strong>，搭配 117 雙軌選修設計，想深耕法學的同學不必盲目轉系也能達成學分目標。`
+        ],
+        calloutTitle: `大學部同學現在可以做什麼？`,
+        calloutBody: `建議先盤點自己偏好「數據治理與民調實作」還是「法制與企業合規」。大一、大二把政治學、行政學、統計與法學緒論／憲法／行政法打穩，大三起即可依性向選修民刑法概要或跨修法律學院科目。`
+      },
+      grad: {
+        title: `給碩士班（35 學分）與碩專班（30 學分）研究生：強化法政治理招牌與實務含金量`,
+        points: [
+          `<strong>數位治理 × 法制監理雙軸並進：</strong>碩士班必修 15 學分已含「AI 與數位治理」及質／量化研究方法；碩專班必修 10 學分則直接納入「行政法研究」與「地方政府與政治」，本就具備高度法政底蘊。`,
+          `<strong>選修高度對應公私部門高階議題：</strong>政府採購法規、金融科技風險與數位監理、行政法專題、公法專題、地方自治法制、能源政策與氣候變遷，精準對接機關與企業中高階主管所需。`,
+          `<strong>善用 6 學分外所承認彈性：</strong>兩班皆可承認外所選修最高 6 學分，若希望加強特定私法或商事法領域，跨所選課機制已成熟運作。`
+        ],
+        calloutTitle: `研究生與在職主管最在意的學位名稱價值`,
+        calloutBody: `更名為「公共政策與法律學系」後，無論未來投身公共事務顧問、法規影響評估（RIA）、ESG 法遵或公職升遷，學歷名稱能更直觀向業界傳達「懂政策又懂法制」的跨界戰力。`
+      },
+      prospective: {
+        title: `給準新生與家長：既保有文官與數據管理穩健出路，又跟上法政跨域潮流`,
+        points: [
+          `<strong>回應高教大趨勢但不走偏鋒：</strong>淡江公行（115 更名公行暨法律）、中央大學（115 設立法律與政府）顯示「政策＋法律」已是主流；銘傳進一步保留「AI 統計＋民意調查＋公共事務實習」，出路比傳統純行政更寬。`,
+          `<strong>誠實溝通司律考試規則：</strong>我們不以「考律師」作為誇大宣傳。更名後屬「相當科系」，若孩子想考律師，透過系上選修加上 20 學分外系跨修，湊齊考選部 7 科 20 學分即可報考。`,
+          `<strong>畢業即戰力，公私部門兩相宜：</strong>除了高普考一般行政／法制／人事，近年成長最快的「企業法遵、政府關係（GR）、ESG 永續幕僚」更是本系畢業生極具優勢的藍海職場。`
+        ],
+        calloutTitle: `家長安心檢核重點`,
+        calloutBody: `入學後孩子會接受紮實的「中英文＋AI 程式設計＋統計分析＋法政基礎」五項基本能力培養，大四並有必修「公共事務實習（3學分）」提前銜接職場，兼顧學理與實務安全網。`
+      }
+    };
+
+    function selectAudience(roleKey) {
+      const data = audienceData[roleKey];
+      const panel = document.getElementById('audience-panel');
+      if (!data || !panel) return;
+
+      const btns = document.querySelectorAll('.btn-tab');
+      btns.forEach(function (btn) {
+        if (btn.dataset.role === roleKey) {
+          btn.classList.add('active');
+        } else {
+          btn.classList.remove('active');
+        }
+      });
+
+      const listItems = data.points.map(function (pt) {
+        return `<li>${pt}</li>`;
+      }).join('');
+
+      panel.innerHTML = `
+        <div>
+          <h3 style="font-family:var(--font-headline); margin:0 0 var(--space-sm); color:var(--primary);">${data.title}</h3>
+          <ul class="audience-points">${listItems}</ul>
+        </div>
+        <div class="audience-callout">
+          <strong style="display:block; margin-bottom:var(--space-xs); color:var(--primary);">${data.calloutTitle}</strong>
+          <p style="margin:0; font-size:0.9375rem; color:var(--on-surface-variant);">${data.calloutBody}</p>
+        </div>
+      `;
+    }
+
+    // --- 2. Strength Courses Data ---
+    const strengthCourses = [
+      { cat: `ai`, tag: `AI 與統計數據`, code: `68308`, name: `AI 與統計軟體分析`, level: `大學部三上必修｜2 學分／3 小時`, desc: `結合 AI 工具與統計軟體實機操作，讓公共管理學生不靠死背、直接具備數據診斷與政策實證分析能力。` },
+      { cat: `ai`, tag: `AI 與統計數據`, code: `68501`, name: `AI 與數位治理`, level: `碩士班一下必修｜3 學分（碩專班選修 68752）`, desc: `探討人工智慧導入政府決策的法制倫理、演算法透明度與數位轉型策略，呼應新興公共治理前沿。` },
+      { cat: `ai`, tag: `AI 與統計數據`, code: `68359`, name: `人工智慧與政策管理`, level: `大學部三下選修｜2 學分`, desc: `搭配大一校定必修「人工智慧概論」「程式設計」與「公共資訊與 AI 應用」，建構四年連貫的科技治理能力。` },
+      { cat: `poll`, tag: `民意調查實作`, code: `07902`, name: `CATI 系統操作與實習`, level: `大學部三上選修｜2 學分／3 小時`, desc: `銘傳公行極具代表性的實務訓練！透過電腦輔助電話訪問系統（CATI）實作，掌握抽樣、訪員督導與民調產出全流程。` },
+      { cat: `poll`, tag: `民意調查實作`, code: `07435 / 07447`, name: `民意調查理論與實務／網路與多媒體民調`, level: `大學部四上選修｜各 2 學分`, desc: `銜接「問卷設計與報告寫作」與「市場調查」，畢業即可投入民調中心、選情研析、市場研究或政策評估機構。` },
+      { cat: `gov`, tag: `公共治理與管理`, code: `07209 / 07315`, name: `行政學／公共管理（一）（二）`, level: `大學部一、三必修｜合計 10 學分`, desc: `本系立系核心，系統性培養政府組織運作、績效管理、跨部門協調與公共服務創新能力。` },
+      { cat: `gov`, tag: `公共治理與管理`, code: `07407`, name: `公共事務實習`, level: `大學部四上必修｜3 學分`, desc: `規定所有大學部學生走入公部門、民意機關、非營利組織或企業公共事務部門實習，提早累積履歷。` },
+      { cat: `esg`, tag: `企業永續與跨界`, code: `07337 / 07355`, name: `政府與企業／永續發展與環境政治`, level: `大學部三下／三上選修｜各 2 學分`, desc: `加上「永續發展與政策創新」，訓練學生理解淨零碳費、企業 ESG 法遵與公私協力（PPP）模式。` },
+      { cat: `esg`, tag: `企業永續與跨界`, code: `07349`, name: `地理資訊系統（GIS）與政策應用`, level: `大學部三下選修｜2 學分`, desc: `運用空間數據進行社區發展、資源配置與都更評估，並可延伸至「政府採購原理與實務」與「敏捷專案管理」。` }
+    ];
+
+    function filterStrengths(cat) {
+      const container = document.getElementById('strength-cards');
+      if (!container) return;
+
+      const btns = document.querySelectorAll('[data-strength]');
+      btns.forEach(function (btn) {
+        if (btn.dataset.strength === cat) {
+          btn.classList.add('active');
+        } else {
+          btn.classList.remove('active');
+        }
+      });
+
+      const list = cat === 'all' ? strengthCourses : strengthCourses.filter(function (item) {
+        return item.cat === cat;
+      });
+
+      container.innerHTML = list.map(function (c) {
+        return `
+          <article class="leaf-card">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:var(--space-xs);">
+              <span class="stamp-tag">${c.tag}</span>
+              <span style="font-size:var(--label-size); color:var(--on-surface-variant);">代號 ${c.code}</span>
+            </div>
+            <h3>${c.name}</h3>
+            <div style="font-size:var(--label-size); font-weight:600; color:var(--secondary);">${c.level}</div>
+            <p style="margin:0; font-size:0.9375rem; color:var(--on-surface-variant);">${c.desc}</p>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // --- 3. Career Pathways Data ---
+    const careerData = {
+      civil: {
+        title: `公職體系與國家考試（一般行政／民政／人事／法制／廉政）`,
+        summary: `公行系原本就是高普考「一般行政、一般民政、人事行政」的搖籃；融入法律模組後，能進一步跨足起薪與專業加給更高的「法制」與「法律廉政」類科。`,
+        competency: `熟悉行政程序、公文與法規設計、政策分析，加上民刑法與訴訟法實務應用。`,
+        positions: `高考三級／普考（一般行政、人事行政、法制、廉政）、調查局／國安局特考、國會法案助理。`,
+        courses: `行政學、公共政策、行政法、公文製作與法規設計、現行考銓制度、民法概要、刑法概要（進階法制建議加修外系訴訟法與民法債物權）。`
+      },
+      compliance: {
+        title: `企業法遵與風險管理（Compliance & Risk Management）`,
+        summary: `近年金融業、科技業與大型製造業成長最快的職缺。企業最頭痛的不是單純訴訟，而是「看不懂主管機關政策動向與監管法規如何落地到內部制度」。`,
+        competency: `兼具企業營運管理、法規變動追蹤、內部稽核與 AI 數據風險識別能力。`,
+        positions: `金融／科技業法遵專員、風險控管幕僚、個人資料保護與 AI 合規專員、政府採購法務窗口。`,
+        courses: `政府與企業、AI 與數位治理、政府採購原理與實務、金融科技風險與數位監理（碩專）、法學緒論、行政法，外系跨修商事法與個資／智財相關課程。`
+      },
+      gr: {
+        title: `政府關係（GR）與企業永續（ESG）幕僚`,
+        summary: `在跨國企業、能源、生技或平台科技公司，GR 團隊負責與政府部門溝通、評估碳費與產業補助政策衝擊，這正是「公共政策＋民意分析＋法規解讀」的絕對主場。`,
+        competency: `懂政策制定過程、民意輿情判讀、法規衝擊評估與公司治理架構。`,
+        positions: `企業公共事務／政府關係（GR）專員、ESG 永續報告書與治理幕僚、政策顧問、產業公會研究員。`,
+        courses: `政策分析與規劃、政策行銷、永續發展與環境政治、永續發展與政策創新、民意調查與網路多媒體民調、議題管理、公共關係。`
+      },
+      law: {
+        title: `法律實務（司律）與科際整合法律研究所（科法所）`,
+        summary: `對想成為律師、司法官或高階企業法務的同學，本系提供兩條務實路徑：在大學部透過「雙軌選修＋外系 20 學分」達標應考門檻，或報考台大、政大、陽明交大等「科法所」。`,
+        competency: `跨領域政策視角結合完整法學推理（科法所非常青睞具政治、公行與數據背景的考生）。`,
+        positions: `執業律師、司法官、企業資深法務、科際整合法律學研究所／學士後法研所。`,
+        courses: `憲法、行政法、社會科學研究方法（碩研方法），搭配外系跨修民法（總則／債／物權）、刑法（總／分則）、民刑訴訟法與商事法湊足 20 學分。`
+      }
+    };
+
+    function selectCareer(key) {
+      const data = careerData[key];
+      const panel = document.getElementById('career-detail-panel');
+      if (!data || !panel) return;
+
+      document.querySelectorAll('.career-btn').forEach(function (btn) {
+        if (btn.dataset.career === key) {
+          btn.classList.add('active');
+        } else {
+          btn.classList.remove('active');
+        }
+      });
+
+      panel.innerHTML = `
+        <div>
+          <span class="stamp-tag navy" style="margin-bottom:var(--space-sm);">職涯定位說明</span>
+          <h3 style="font-family:var(--font-headline); font-weight:700; font-size:var(--subhead-size); margin:var(--space-xs) 0 var(--space-sm); color:var(--primary);">${data.title}</h3>
+          <p style="margin:0 0 var(--space-md);">${data.summary}</p>
+          <p style="margin:0;"><strong>核心競爭力：</strong>${data.competency}</p>
+        </div>
+        <div style="background:var(--surface-container); padding:var(--space-md); border-left:3px solid var(--outline);">
+          <p style="margin:0 0 var(--space-sm);"><strong>常見目標職位：</strong><br>${data.positions}</p>
+          <p style="margin:0;"><strong>本系對應核心課程與準備方向：</strong><br><span style="color:var(--on-surface-variant); font-size:0.9375rem;">${data.courses}</span></p>
+        </div>
+      `;
+    }
+
+    // --- 4. Complete 114 Curriculum Data (Grounded in the 3 PDFs) ---
+    const curriculumDB = {
+      ug: {
+        summary: `總畢業學分：<strong>128</strong>（校定必修 16、通識 12、專業必修 <strong>59</strong>、專業選修 <strong>41</strong>）｜承認外系選修上限：<strong>20 學分</strong>｜畢業須通過英語、資訊、中文、運動及專業基本能力檢定。`,
+        courses: [
+          { cat: `校定必修`, code: `00123 / 00124`, name: `中國文學鑑賞與創作（一）（二）`, term: `一上 / 一下`, type: `必修`, cr: `4`, hr: `4` },
+          { cat: `校定必修`, code: `01115~01216`, name: `大一英文（一）（二）、大二英文（一）（二）`, term: `大一～大二`, type: `必修`, cr: `8`, hr: `8` },
+          { cat: `校定必修`, code: `00911 / 13285`, name: `人工智慧概論、程式設計`, term: `一上 / 一下`, type: `必修`, cr: `4`, hr: `6` },
+          { cat: `校定必修`, code: `00121~00222`, name: `體育（壹）～（肆）`, term: `大一～大二`, type: `必修`, cr: `0`, hr: `8` },
+          { cat: `專業必修`, code: `07104`, name: `法學緒論`, term: `一上`, type: `必修`, cr: `2`, hr: `2` },
+          { cat: `專業必修`, code: `07107 / 07108`, name: `政治學（一）（二）`, term: `一上 / 一下`, type: `必修`, cr: `6`, hr: `6` },
+          { cat: `專業必修`, code: `07109 / 07110`, name: `中華民國憲法與政府（一）（二）`, term: `一上 / 一下`, type: `必修`, cr: `4`, hr: `4` },
+          { cat: `專業必修`, code: `07209 / 07210`, name: `行政學（一）（二）`, term: `一上 / 一下`, type: `必修`, cr: `6`, hr: `6` },
+          { cat: `專業必修`, code: `07114`, name: `經濟學`, term: `一下`, type: `必修`, cr: `3`, hr: `3` },
+          { cat: `專業必修`, code: `07213 / 07214`, name: `應用統計學（一）（二）`, term: `二上 / 二下`, type: `必修`, cr: `4`, hr: `4` },
+          { cat: `專業必修`, code: `07215 / 07216`, name: `行政法（一）（二）`, term: `二上 / 二下`, type: `必修`, cr: `4`, hr: `4` },
+          { cat: `專業必修`, code: `07217`, name: `比較政府`, term: `二上`, type: `必修`, cr: `3`, hr: `3` },
+          { cat: `專業必修`, code: `07313 / 07314`, name: `公共政策（一）（二）`, term: `二上 / 二下`, type: `必修`, cr: `4`, hr: `4` },
+          { cat: `專業必修`, code: `07304`, name: `社會科學研究方法`, term: `三上`, type: `必修`, cr: `3`, hr: `3` },
+          { cat: `專業必修`, code: `07315 / 07316`, name: `公共管理（一）（二）`, term: `三上 / 三下`, type: `必修`, cr: `4`, hr: `4` },
+          { cat: `專業必修`, code: `68308`, name: `AI 與統計軟體分析`, term: `三上`, type: `必修`, cr: `2`, hr: `3` },
+          { cat: `專業必修`, code: `07309`, name: `公共人力資源管理`, term: `三下`, type: `必修`, cr: `3`, hr: `3` },
+          { cat: `專業必修`, code: `07319`, name: `地方政府與自治`, term: `三下`, type: `必修`, cr: `3`, hr: `3` },
+          { cat: `專業必修`, code: `07404 / 07405`, name: `公共事務專題研究（一）（二）`, term: `三下 / 四上`, type: `必修`, cr: `2`, hr: `4` },
+          { cat: `專業必修`, code: `07301`, name: `政府財政與預算`, term: `四上`, type: `必修`, cr: `3`, hr: `3` },
+          { cat: `專業必修`, code: `07407`, name: `公共事務實習`, term: `四上`, type: `必修`, cr: `3`, hr: `3` },
+          { cat: `國家文官培育組`, code: `07240`, name: `公文製作與法規設計`, term: `二上`, type: `選修`, cr: `2`, hr: `2` },
+          { cat: `國家文官培育組`, code: `07236`, name: `溝通與談判`, term: `二下`, type: `選修`, cr: `2`, hr: `2` },
+          { cat: `國家文官培育組`, code: `07332 / 07339`, name: `民法概要、刑法概要`, term: `三上 / 三下`, type: `選修`, cr: `4`, hr: `4` },
+          { cat: `國家文官培育組`, code: `07334 / 07340`, name: `政策分析與規劃、政策執行與評估`, term: `三上 / 三下`, type: `選修`, cr: `4`, hr: `4` },
+          { cat: `國家文官培育組`, code: `07347`, name: `組織理論與行為`, term: `三上`, type: `選修`, cr: `2`, hr: `2` },
+          { cat: `國家文官培育組`, code: `07341~07343`, name: `民政／人事／行政講座與研習`, term: `三下～四上`, type: `選修`, cr: `6`, hr: `6` },
+          { cat: `國家文官培育組`, code: `07434 / 07440`, name: `現行考銓制度、各國人事制度`, term: `四上 / 四下`, type: `選修`, cr: `4`, hr: `4` },
+          { cat: `國家文官培育組`, code: `07451`, name: `府際與跨域治理`, term: `四上`, type: `選修`, cr: `2`, hr: `2` },
+          { cat: `組織行政管理組`, code: `07113 / 07333`, name: `公共事務導讀、非營利組織與管理`, term: `一上 / 一下`, type: `選修`, cr: `4`, hr: `4` },
+          { cat: `組織行政管理組`, code: `07238 / 07239`, name: `政治經濟學、政策行銷`, term: `二下`, type: `選修`, cr: `4`, hr: `4` },
+          { cat: `組織行政管理組`, code: `07350 / 07351`, name: `專案管理、專案管理與軟體應用`, term: `二下 / 三上`, type: `選修`, cr: `4`, hr: `4` },
+          { cat: `組織行政管理組`, code: `07348`, name: `社會創新與社區發展`, term: `三上`, type: `選修`, cr: `2`, hr: `2` },
+          { cat: `組織行政管理組`, code: `07337 / 07344`, name: `政府與企業、議題管理`, term: `三下`, type: `選修`, cr: `4`, hr: `4` },
+          { cat: `組織行政管理組`, code: `07349 / 07450`, name: `地理資訊系統與政策應用、電影與公共事務`, term: `三下 / 四上`, type: `選修`, cr: `4`, hr: `4` },
+          { cat: `民意調查組`, code: `07231 / 07901`, name: `公共關係、問卷設計與報告寫作`, term: `二上 / 二下`, type: `選修`, cr: `4`, hr: `4` },
+          { cat: `民意調查組`, code: `07902`, name: `CATI 系統操作與實習`, term: `三上`, type: `選修`, cr: `2`, hr: `3` },
+          { cat: `民意調查組`, code: `07931`, name: `市場調查`, term: `三下`, type: `選修`, cr: `2`, hr: `2` },
+          { cat: `民意調查組`, code: `07435 / 07447`, name: `民意調查理論與實務、網路與多媒體民調`, term: `四上`, type: `選修`, cr: `4`, hr: `4` },
+          { cat: `民意調查組`, code: `07441`, name: `質化研究方法與應用`, term: `四下`, type: `選修`, cr: `2`, hr: `2` },
+          { cat: `選修-其他`, code: `68358 / 68359`, name: `公共資訊與 AI 應用、人工智慧與政策管理`, term: `二上 / 三下`, type: `選修`, cr: `4`, hr: `4` },
+          { cat: `選修-其他`, code: `07355 / 68332`, name: `永續發展與環境政治、永續發展與政策創新`, term: `三上 / 三下`, type: `選修`, cr: `4`, hr: `4` },
+          { cat: `選修-其他`, code: `07353 / 68331`, name: `政府採購原理與實務、敏捷專案管理`, term: `三下`, type: `選修`, cr: `4`, hr: `4` },
+          { cat: `選修-其他`, code: `07002 / 07310`, name: `政府決策與民意數據探索、決策資訊軟體`, term: `三下`, type: `選修`, cr: `4`, hr: `4` },
+          { cat: `選修-其他`, code: `68432 / 68433`, name: `移民暨國籍法、民主化與國家發展`, term: `四上`, type: `選修`, cr: `4`, hr: `4` },
+          { cat: `選修-其他`, code: `68356 / 68357`, name: `公共行政專業英文（一）（二）`, term: `三上 / 三下`, type: `選修`, cr: `4`, hr: `4` },
+          { cat: `選修-其他`, code: `07131 / 07132 / 07243`, name: `社會學、心理學、組織心理學（含網路政治學、議會政治與立法等）`, term: `大一～大二`, type: `選修`, cr: `2~`, hr: `2~` },
+          { cat: `選修-其他`, code: `07449 / 07453 / 07439 / 68434`, name: `人事行政學、社會福利政策導論、性別政治、中國研究與兩岸關係`, term: `四上 / 四下`, type: `選修`, cr: `2~`, hr: `2~` }
+        ]
+      },
+      ma: {
+        summary: `總畢業學分：<strong>35</strong>（專業必修 <strong>15</strong>、專業選修 <strong>20</strong>、碩士論文 0 學分）｜可承認外所選修：最高 <strong>6 學分</strong>｜須通過英語檢定（或修習英文簡報／社交／商務／跨文化英文補救認列）與學術倫理。`,
+        courses: [
+          { cat: `專業必修`, code: `86504 / 96261`, name: `公共管理研究、質化研究方法`, term: `一上`, type: `必修`, cr: `6`, hr: `6` },
+          { cat: `專業必修`, code: `68501`, name: `AI 與數位治理`, term: `一下`, type: `必修`, cr: `3`, hr: `3` },
+          { cat: `專業必修`, code: `86503 / 96260`, name: `公共政策研究、量化研究方法`, term: `一下`, type: `必修`, cr: `6`, hr: `6` },
+          { cat: `國家文官培育組`, code: `86502 / 96254 / 96547`, name: `公共資訊管理研究、策略管理研究、全球治理研究`, term: `一上`, type: `選修`, cr: `2/門`, hr: `2/門` },
+          { cat: `國家文官培育組`, code: `86532 / 86537 / 86542 / 86632`, name: `公共事務專題講座、社會心理學專題、人力資源管理專題、非營利組織與管理`, term: `一上`, type: `選修`, cr: `2/門`, hr: `2/門` },
+          { cat: `國家文官培育組`, code: `86549`, name: `行政法專題研究`, term: `一下`, type: `選修`, cr: `2`, hr: `2` },
+          { cat: `國家文官培育組`, code: `86543 / 86548 / 86551 / 86552`, name: `議會政治專題、府際關係研究、政策規劃研究、社區發展專題研究`, term: `一下`, type: `選修`, cr: `2/門`, hr: `2/門` },
+          { cat: `國家文官培育組`, code: `96252 / 96255 / 96256 / 96542`, name: `論文與研究報告寫作專題、政策行銷研究、領導效能專題、政治經濟學`, term: `一下`, type: `選修`, cr: `2/門`, hr: `2/門` },
+          { cat: `國家文官培育組`, code: `86538 / 86636 / 86638 / 86639`, name: `政府預算與財政研究、政策執行與評估研究、政府與企業專題、地方自治法制研究`, term: `二上`, type: `選修`, cr: `2/門`, hr: `2/門` },
+          { cat: `國家文官培育組`, code: `86641~96251 / PA002`, name: `行政倫理專題、溝通與談判研究、組織理論與行為專題、決策理論與政策分析專題、GIS 專題研究`, term: `二上`, type: `選修`, cr: `2/門`, hr: `2/門` },
+          { cat: `國家文官培育組`, code: `86651 / 96258`, name: `媒體與公共關係、公共治理專題研究`, term: `二下`, type: `選修`, cr: `2/門`, hr: `2/門` },
+          { cat: `選修-其他`, code: `86555`, name: `公法專題研究`, term: `一上`, type: `選修`, cr: `2`, hr: `2` },
+          { cat: `選修-其他`, code: `86539 / 86541 / 86553`, name: `專案管理、領導心理學、社會福利政策研究`, term: `一上`, type: `選修`, cr: `2/門`, hr: `2/門` },
+          { cat: `選修-其他`, code: `68556 / 86540 / 86547 / 86554 / 96546`, name: `政府服務創新、公部門專案管理個案研究、地方政府與政治研究、能源政策與氣候變遷研究、兩岸治理專題研究`, term: `一下`, type: `選修`, cr: `2/門`, hr: `2/門` },
+          { cat: `選修-其他`, code: `86001`, name: `公共論述與政策敘事`, term: `二上`, type: `選修`, cr: `2`, hr: `2` },
+          { cat: `選修-其他`, code: `01611~01614`, name: `英文簡報、商務英文、社交英文、跨文化英文（可作英檢補救並認列專業選修）`, term: `一上 / 一下`, type: `選修`, cr: `2/門`, hr: `2/門` }
+        ]
+      },
+      empa: {
+        summary: `總畢業學分：<strong>30</strong>（專業必修 <strong>10</strong>、專業選修 <strong>16</strong>、碩士論文 <strong>4</strong>）｜可承認外所選修：最高 <strong>6 學分</strong>｜規定選修中「量化研究方法」「質化研究方法」至少須修讀一科。`,
+        courses: [
+          { cat: `論文`, code: `99996`, name: `碩士論文`, term: `二下`, type: `必修`, cr: `4`, hr: `4` },
+          { cat: `專業必修`, code: `68701 / 79502`, name: `社會科學研究方法、公共管理研究`, term: `一上`, type: `必修`, cr: `4`, hr: `4` },
+          { cat: `專業必修`, code: `79770`, name: `行政法研究`, term: `一上`, type: `必修`, cr: `2`, hr: `2` },
+          { cat: `專業必修`, code: `79603 / 79606`, name: `公共政策研究、地方政府與政治`, term: `一下`, type: `必修`, cr: `4`, hr: `4` },
+          { cat: `選修-其他`, code: `68752 / 79509`, name: `人工智慧與數位治理、公共資訊管理研究`, term: `一下 / 一上`, type: `選修`, cr: `2/門`, hr: `2/門` },
+          { cat: `選修-其他`, code: `79564 / 79674`, name: `金融科技與管理趨勢、金融科技風險與數位監理`, term: `一下`, type: `選修`, cr: `2/門`, hr: `2/門` },
+          { cat: `選修-其他`, code: `79567 / 79568 / 79771`, name: `公法專題研究、政府採購政策與法規、觀光政策與法規`, term: `一上 / 一下`, type: `選修`, cr: `2/門`, hr: `2/門` },
+          { cat: `選修-其他`, code: `79506 / 79547 / 79637`, name: `地方自治法制研究、行政倫理研究、行政倫理專題`, term: `一下 / 二上`, type: `選修`, cr: `2/門`, hr: `2/門` },
+          { cat: `選修-其他`, code: `79657 / 79658`, name: `質化研究方法、量化研究方法（至少須修讀一科）`, term: `一下`, type: `選修`, cr: `2/門`, hr: `2/門` },
+          { cat: `選修-其他`, code: `79664 / 79667`, name: `談判技巧與危機處理專題研究、都市更新與產業重建`, term: `一下`, type: `選修`, cr: `2/門`, hr: `2/門` },
+          { cat: `選修-其他`, code: `79561 / 79562 / 79605`, name: `專案管理、公部門專案管理個案研究、政府財政及預算`, term: `一上 / 一下`, type: `選修`, cr: `2/門`, hr: `2/門` },
+          { cat: `選修-其他`, code: `79669 / 79671 / 79643`, name: `民意調查專題、公共管理實務專題講座、媒體與公共關係`, term: `二上 / 二下`, type: `選修`, cr: `2/門`, hr: `2/門` }
+        ]
+      }
+    };
+
+    function onProgramChange() {
+      const progSelect = document.getElementById('program-select');
+      const catSelect = document.getElementById('category-select');
+      if (!progSelect || !catSelect) return;
+
+      const prog = curriculumDB[progSelect.value];
+      if (!prog) return;
+
+      const cats = [];
+      prog.courses.forEach(function (c) {
+        if (cats.indexOf(c.cat) === -1) cats.push(c.cat);
+      });
+
+      catSelect.innerHTML = `<option value="all">全部分類</option>` + cats.map(function (cat) {
+        return `<option value="${cat}">${cat}</option>`;
+      }).join('');
+
+      renderCourseTable();
+    }
+
+    function renderCourseTable() {
+      const progSelect = document.getElementById('program-select');
+      const catSelect = document.getElementById('category-select');
+      const searchInput = document.getElementById('course-search');
+      const summaryBar = document.getElementById('program-summary-bar');
+      const tbody = document.getElementById('course-table-body');
+      if (!progSelect || !catSelect || !searchInput || !summaryBar || !tbody) return;
+
+      const prog = curriculumDB[progSelect.value];
+      if (!prog) return;
+
+      summaryBar.innerHTML = `
+        <span class="figure-label">目前檢視學制規定摘要</span>
+        <div style="font-size:0.9375rem; color:var(--on-surface);">${prog.summary}</div>
+      `;
+
+      const catFilter = catSelect.value;
+      const kw = searchInput.value.trim().toLowerCase();
+
+      const rows = prog.courses.filter(function (c) {
+        const matchCat = catFilter === 'all' || c.cat === catFilter;
+        const matchKw = !kw || c.name.toLowerCase().indexOf(kw) !== -1 || c.code.toLowerCase().indexOf(kw) !== -1;
+        return matchCat && matchKw;
+      });
+
+      if (rows.length === 0) {
+        tbody.innerHTML = `
+          <tr>
+            <td colspan="7" style="text-align:center; padding:var(--space-lg); color:var(--on-surface-variant);">
+              查無符合「${searchInput.value.trim()}」的課程，請清空關鍵字或切換其他分類。
+            </td>
+          </tr>
+        `;
+        return;
+      }
+
+      tbody.innerHTML = rows.map(function (r) {
+        const typeTag = r.type === '必修' ? `<span class="stamp-tag navy">必修</span>` : `<span class="stamp-tag">選修</span>`;
+        return `
+          <tr>
+            <td>${r.cat}</td>
+            <td style="font-variant-numeric:tabular-nums;">${r.code}</td>
+            <td><strong>${r.name}</strong></td>
+            <td>${r.term}</td>
+            <td>${typeTag}</td>
+            <td class="num-col">${r.cr}</td>
+            <td class="num-col">${r.hr}</td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    // --- 5. Bar Exam 20-Credit Planner ---
+    const barSubjects = [
+      { id: `const`, name: `中華民國憲法（含政府）`, source: `系內必修｜最高採計 3 學分`, credits: 3, channel: `dept`, checked: true },
+      { id: `adminlaw`, name: `行政法`, source: `系內必修｜最高採計 3 學分`, credits: 3, channel: `dept`, checked: true },
+      { id: `civil_gen`, name: `民法（總則／概要）`, source: `系內選修或外系跨修｜採計 3 學分`, credits: 3, channel: `dept`, checked: true },
+      { id: `civil_obl`, name: `民法債編（總論／各論）`, source: `建議外系跨修（20 學分額度）｜採計 3 學分`, credits: 3, channel: `ext`, checked: false },
+      { id: `civil_prop`, name: `民法物權（或親屬繼承）`, source: `建議外系跨修（20 學分額度）｜採計 3 學分`, credits: 3, channel: `ext`, checked: false },
+      { id: `crim_gen`, name: `刑法（總則／概要）`, source: `系內選修或外系跨修｜採計 3 學分`, credits: 3, channel: `dept`, checked: true },
+      { id: `civ_proc`, name: `民事訴訟法`, source: `建議外系跨修（20 學分額度）｜採計 3 學分`, credits: 3, channel: `ext`, checked: false },
+      { id: `crim_proc`, name: `刑事訴訟法`, source: `建議外系跨修（20 學分額度）｜採計 3 學分`, credits: 3, channel: `ext`, checked: false },
+      { id: `comm_law`, name: `商事法（公司法／證交法等）`, source: `建議外系跨修（20 學分額度）｜採計 3 學分`, credits: 3, channel: `ext`, checked: false }
+    ];
+
+    function renderBarChecklist() {
+      const container = document.getElementById('bar-checklist');
+      if (!container) return;
+
+      container.innerHTML = barSubjects.map(function (item, idx) {
+        const checkedAttr = item.checked ? 'checked' : '';
+        const checkedCls = item.checked ? 'checked' : '';
+        return `
+          <label class="check-card ${checkedCls}" for="bar-cb-${item.id}">
+            <input type="checkbox" id="bar-cb-${item.id}" ${checkedAttr} onchange="toggleBarSubject(${idx}, this.checked)">
+            <div>
+              <strong style="display:block; font-size:0.9375rem;">${item.name}</strong>
+              <span style="font-size:var(--label-size); color:var(--on-surface-variant);">${item.source}</span>
+            </div>
+          </label>
+        `;
+      }).join('');
+
+      updateBarResult();
+    }
+
+    function toggleBarSubject(index, isChecked) {
+      if (barSubjects[index]) {
+        barSubjects[index].checked = isChecked;
+        renderBarChecklist();
+      }
+    }
+
+    function applyBarPreset(preset) {
+      let activeIds = [];
+      if (preset === 'admin') {
+        activeIds = [`const`, `adminlaw`, `civil_gen`, `crim_gen`];
+      } else if (preset === 'corp') {
+        activeIds = [`const`, `adminlaw`, `civil_gen`, `civil_obl`, `comm_law`];
+      } else if (preset === 'bar') {
+        activeIds = [`const`, `adminlaw`, `civil_gen`, `civil_obl`, `crim_gen`, `civ_proc`, `crim_proc`];
+      }
+
+      barSubjects.forEach(function (s) {
+        s.checked = activeIds.indexOf(s.id) !== -1;
+      });
+      renderBarChecklist();
+    }
+
+    function updateBarResult() {
+      const creditsEl = document.getElementById('bar-credits-display');
+      const subjectsEl = document.getElementById('bar-subjects-display');
+      const fillEl = document.getElementById('bar-progress-fill');
+      const wrapEl = document.getElementById('bar-progress-wrap');
+      const statusEl = document.getElementById('bar-status-text');
+      const adviceEl = document.getElementById('bar-advice-text');
+      if (!creditsEl || !subjectsEl || !fillEl || !wrapEl || !statusEl || !adviceEl) return;
+
+      let totalCredits = 0;
+      let subjectCount = 0;
+      let extCredits = 0;
+
+      barSubjects.forEach(function (s) {
+        if (s.checked) {
+          subjectCount += 1;
+          totalCredits += s.credits;
+          if (s.channel === 'ext') extCredits += s.credits;
+        }
+      });
+
+      const pct = Math.min(100, Math.round((totalCredits / 20) * 100));
+      creditsEl.textContent = `${totalCredits} / 20 學分`;
+      subjectsEl.textContent = `已選 ${subjectCount} / 7 科`;
+      fillEl.style.width = `${pct}%`;
+      wrapEl.setAttribute('aria-valuenow', String(totalCredits));
+
+      if (subjectCount >= 7 && totalCredits >= 20) {
+        fillEl.classList.add('ready');
+        statusEl.textContent = `已達「至少 7 科、合計 20 學分以上」應考門檻模擬標準`;
+        statusEl.style.color = `var(--secondary)`;
+        adviceEl.textContent = `你所選修的跨院科目約需動用外系承認額度中的 ${extCredits} 學分（遠低於銘傳現行 20 學分外系上限），可在四年 128 學分內完成，不須延畢即可取得相當科系報考律師資格。`;
+      } else {
+        fillEl.classList.remove('ready');
+        const lackSub = Math.max(0, 7 - subjectCount);
+        const lackCr = Math.max(0, 20 - totalCredits);
+        statusEl.textContent = `目前偏向公職／法遵基礎配置（距司律門檻尚差 ${lackSub} 科、${lackCr} 學分）`;
+        statusEl.style.color = `var(--primary)`;
+        adviceEl.textContent = `若目標為一般行政、人事行政、企業法遵或 GR 政府關係，此法學配置已足夠建立競爭力；若日後決定轉往律師國考，可隨時利用 20 學分外系承認額度補足民事訴訟法、刑事訴訟法、債編或商事法。`;
+      }
+    }
+
+    // --- 6. FAQ Data ---
+    const faqList = [
+      {
+        cat: `rights`,
+        tag: `課表與在學生權益`,
+        q: `117 學年度更名後，已經入學（114 學年度及以前）的大學部、碩士班與碩專班同學，畢業學分會被打亂或被迫重修嗎？`,
+        a: `不會。大學修業規定以「入學年度課程架構表」為原則，既有的畢業學分總數（大學部 128、碩士班 35、碩專班 30）與必修課表不會無故追溯增加同學負擔。依銘傳現行課表附註精神，新設或調整之選修課程多可「追溯至以前入學學生適用」，換句話說，在學生只會享受到更多法政新選修資源與更名的學歷光環，不會被強迫補考陌生的法律必修。`
+      },
+      {
+        cat: `fear`,
+        tag: `法律畏懼與分層學習`,
+        q: `我以前對法律有點害怕，覺得要死背六法全書，更名後會不會讀得很痛苦？`,
+        a: `請完全放心。「公共政策與法律學系」不是傳統法律系，法律在這裡的定位是「解決公共問題的工具」而非背誦競賽。本系採分層引導：大一從生活化與政治脈絡切入「法學緒論」與「憲法」，大二銜接公部門核心「行政法」；至於民法、刑法與進階法規，則透過選修分流讓有興趣的同學深化。怕背法條的同學，依然可以專注在政策分析、AI 統計與民意調查主軸上發光。`
+      },
+      {
+        cat: `career`,
+        tag: `司律迷思與跨域出路`,
+        q: `系名加上「法律」兩個字，是不是代表以後全系都要去考律師或司法官？`,
+        a: `完全不是。事實上，企業界近年成長最快的反而是「企業法遵（Compliance）」、「政府關係（GR）」與「ESG 永續合規」幕僚，加上原本的高普考一般行政、人事行政與民意調查產業，絕大多數職涯並不需要律師執照。我們把「公行 × 法律」定位為雙引擎，就是要讓不考司律的同學能用政策與法律語言跟企業對話，想考司律的同學也有明確管道能跨修達標。`
+      },
+      {
+        cat: `rights`,
+        tag: `課表與在學生權益`,
+        q: `原本銘傳公行最強的「AI 與統計軟體分析」、「CATI 民意調查」和「政府與企業」會不會被法律課程擠掉？`,
+        a: `不會被取代，反而是更名後最關鍵的差異化武器！全國許多法政科系沒有自己的民調實習系統，也沒有大一 AI 程式設計接軌大三「AI 與統計軟體分析」的完整訓練。未來 117 課規採取「雙軌選修模組」，正是為了完整保留數位治理、民調實作與公共管理優勢，再與法律能力相乘。`
+      },
+      {
+        cat: `career`,
+        tag: `司律迷思與跨域出路`,
+        q: `如果我未來真的想考律師，只靠「公共政策與法律學系」的系內必修課夠嗎？`,
+        a: `不夠，因此我們在網頁第 5 節做了最誠實的預期管理。依《律師考試規則》第 5 條，「公共政策與法律學系」須修畢民法、刑法、商事法、訴訟法等指定核心領域至少 7 科、合計 20 學分以上（每科至多採計 3 學分）才具備應考資格。本系大學部現行即承認高達 20 學分外系選修，想考律師的同學務必善用該額度跨修法律學院核心課，或於畢業後報考各大學「科際整合法律學研究所（科法所）」。`
+      },
+      {
+        cat: `fear`,
+        tag: `法律畏懼與分層學習`,
+        q: `碩士班與碩專班在職研究生時間有限，更名對研究或職場升遷有什麼實質幫助？`,
+        a: `碩士班與碩專班原本就已將「AI 與數位治理」、「行政法研究」、「公法專題」、「地方自治法制」及「政府採購政策與法規」、「金融科技風險與數位監理」納入課表。更名為「公共政策與法律學系」後，讓研究生的學位名稱與實際修讀的數位監理、法制分析訓練完全對齊，在政府機關升遷、企業風險管理或政策顧問職位上更具辨識度。`
+      },
+      {
+        cat: `fear`,
+        tag: `法律畏懼與分層學習`,
+        q: `準新生與家長常擔心：同時學「政策」又學「法律」，會不會變成兩邊都只學皮毛？`,
+        a: `這取決於課程設計是否失焦。如果強迫每位學生同時修滿傳統公行與傳統法律所有必修，反而會造成課業消化不良。本系的設計邏輯是「共同核心打底＋大三大四模組分流＋20 學分外系精準補強」：所有學生都具備紮實的公行管理、統計 AI 與公法基礎，再依職涯選擇深化「數據治理」或「法制實務」，避免樣樣通、樣樣鬆。`
+      },
+      {
+        cat: `career`,
+        tag: `司律迷思與跨域出路`,
+        q: `沒有律師牌照，單純「懂政策＋懂基礎法規＋會數據分析」，在私人企業真的找得到好工作嗎？`,
+        a: `非常搶手。在科技、金融、能源與製造業，純法律背景常不熟悉政府預算與政策運作，純商管背景又看不懂法規風險與環評／碳費法條。能閱讀法規、用數據做衝擊評估、又能撰寫政策說帖與合規報告的跨域人才，正是企業法遵部門、ESG 永續辦公室與 GR 政府關係團隊最缺的中堅戰力。`
+      }
+    ];
+
+    function filterFaq(cat) {
+      const container = document.getElementById('faq-container');
+      if (!container) return;
+
+      document.querySelectorAll('[data-faq]').forEach(function (btn) {
+        if (btn.dataset.faq === cat) {
+          btn.classList.add('active');
+        } else {
+          btn.classList.remove('active');
+        }
+      });
+
+      const items = cat === 'all' ? faqList : faqList.filter(function (item) {
+        return item.cat === cat;
+      });
+
+      container.innerHTML = items.map(function (item, idx) {
+        const isOpen = idx === 0 ? 'open' : '';
+        const symbol = idx === 0 ? '−' : '+';
+        return `
+          <div class="faq-item ${isOpen}">
+            <button type="button" class="faq-trigger" aria-expanded="${idx === 0 ? 'true' : 'false'}" onclick="toggleFaqItem(this)">
+              <span class="faq-q-wrap">
+                <span class="stamp-tag">${item.tag}</span>
+                <span>${item.q}</span>
+              </span>
+              <span class="faq-icon" aria-hidden="true">${symbol}</span>
+            </button>
+            <div class="faq-body">
+              <p style="margin:0;">${item.a}</p>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function toggleFaqItem(btn) {
+      const item = btn.closest('.faq-item');
+      if (!item) return;
+      const isOpen = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      const icon = btn.querySelector('.faq-icon');
+      if (icon) icon.textContent = isOpen ? '−' : '+';
+    }
+
+    function copyShareSummary() {
+      const status = document.getElementById('copy-status');
+      const text = `【銘傳公行 117 學年度擬更名「公共政策與法律學系」重點懶人包】\n1. 核心理念：「公行 × 法律」雙引擎並重！法律是賦能工具，完整保留原本最強的 AI 與統計軟體分析、CATI 民意調查實作、公共管理與 ESG 課程，絕非強迫全員背法條考律師。\n2. 課表與跨修彈性：大學部維持 128 學分（含 20 學分外系跨修空間）；碩士班 35 學分、碩專班 30 學分（各含 6 學分外所承認彈性）。\n3. 四大職涯出口：高普考行政與法制類科、企業法遵與風險管理、政府關係 GR 與 ESG 永續、司律實務（依律師考試規則第5條修滿7科20學分）與科法所深造。`;
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () {
+          if (status) status.textContent = `已複製重點摘要文字，可直接貼上分享給同學或家長。`;
+        }).catch(function () {
+          if (status) status.textContent = `瀏覽器未授權自動複製，建議直接截圖或分享本頁內容。`;
+        });
+      } else {
+        if (status) status.textContent = `此檢視環境不支援剪貼簿 API，可直接分享本說明頁。`;
+      }
+    }
+
+    // --- 7. Chart.js Comparison Chart (Reading tokens from :root) ---
+    function initComparisonChart() {
+      const canvas = document.getElementById('curriculumCompareChart');
+      if (!canvas || typeof Chart === 'undefined') return;
+
+      const styles = getComputedStyle(document.documentElement);
+      const colNavy = styles.getPropertyValue('--data-1').trim();
+      const colBrass = styles.getPropertyValue('--data-2').trim();
+      const colGreen = styles.getPropertyValue('--data-3').trim();
+      const colSlate = styles.getPropertyValue('--data-4').trim();
+      const colText = styles.getPropertyValue('--on-surface').trim();
+      const colGrid = styles.getPropertyValue('--outline-variant').trim();
+
+      new Chart(canvas, {
+        type: 'bar',
+        data: {
+          labels: [`淡江公行暨法律（115 課規 59 學分）`, `銘傳公事公行（114 課規 59 學分）`],
+          datasets: [
+            {
+              label: `法律核心（憲法/民刑法/行政法/法緒）`,
+              data: [22, 10],
+              backgroundColor: colNavy
+            },
+            {
+              label: `公共行政與政策治理核心`,
+              data: [28, 34],
+              backgroundColor: colBrass
+            },
+            {
+              label: `AI、統計與研究方法實作`,
+              data: [9, 12],
+              backgroundColor: colGreen
+            },
+            {
+              label: `公共事務實習（職場接軌）`,
+              data: [0, 3],
+              backgroundColor: colSlate
+            }
+          ]
+        },
+        options: {
+          indexAxis: 'y',
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            x: {
+              stacked: true,
+              max: 59,
+              title: { display: true, text: `專業／系訂必修學分數（共 59 學分）`, color: colText },
+              grid: { color: colGrid },
+              ticks: { color: colText }
+            },
+            y: {
+              stacked: true,
+              grid: { display: false },
+              ticks: { color: colText }
+            }
+          },
+          plugins: {
+            legend: {
+              position: 'bottom',
+              labels: { color: colText, boxWidth: 14 }
+            },
+            tooltip: {
+              callbacks: {
+                label: function (ctx) {
+                  return `${ctx.dataset.label}：${ctx.parsed.x} 學分`;
+                }
+              }
+            }
+          }
+        }
+      });
+    }
+
+    // --- 8. IntersectionObserver Scroll Reveal ---
+    function initRevealObserver() {
+      const els = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window)) {
+        els.forEach(function (el) { el.classList.add('visible'); });
+        return;
+      }
+      const obs = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08 });
+
+      els.forEach(function (el) { obs.observe(el); });
+    }
+
+    // --- Initialize Everything on DOM Ready ---
+    document.addEventListener('DOMContentLoaded', function () {
+      selectAudience('undergrad');
+      filterStrengths('all');
+      selectCareer('civil');
+      onProgramChange();
+      renderBarChecklist();
+      filterFaq('all');
+      initComparisonChart();
+      initRevealObserver();
+    });
+  </script>
+</body>
+</html>
